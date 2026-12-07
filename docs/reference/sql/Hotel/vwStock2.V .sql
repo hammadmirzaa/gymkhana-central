@@ -1,0 +1,1 @@
+ CREATE view vwStock2 as SELECT     itemCode,sum(Oqty) AS Opening,sum(oamount) as OAmount, sum(PurQty) AS PurQty, sum(PurAmount) AS PurAmount,sum(PRtnQty) as PRtnQty,sum(PrtnAmt) as PrtnAmt,sum(issQty) as issQty,sum(issAmt) as issAmt,sum(irtnQty) as irtnQty,sum(irtnamt) as irtnamt,dept From vwstock1 group by dept,itemcode

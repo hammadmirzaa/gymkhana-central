@@ -1,0 +1,1 @@
+CREATE view vwFBChart AS SELECT TOP 100 PERCENT SUM(total) AS Sale, CDate as day FROM  dbo.billmain WHERE (dbo.billmain.cdate >=  '20/Oct/2023')   group by cdate   order by cdate  

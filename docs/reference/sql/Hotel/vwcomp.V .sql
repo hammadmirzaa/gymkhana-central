@@ -1,0 +1,1 @@
+CREATE view vwcomp  as SELECT     SUM(dbo.BillDetail1.Amount) AS amount FROM         dbo.BillMain1 INNER JOIN  dbo.BillDetail1 ON dbo.BillMain1.BillID = dbo.BillDetail1.BillID AND dbo.BillMain1.ResId = dbo.BillDetail1.ResId WHERE     (dbo.BillMain1.ResId = 2) AND (dbo.BillMain1.CDate = '07/Jul/2007')

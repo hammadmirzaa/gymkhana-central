@@ -1,0 +1,1 @@
+CREATE VIEW vwMemberBillSum AS SELECT   count(billid) as NOB, SUM(NOGuest) AS nop, SUM(Total) AS total, SUM(Service) AS Service, SUM(GTotal) AS gtotal, CustomerId From dbo.BillMain WHERE     (CDate between  '05/Sep/2026' and  '05/Sep/2026') GROUP BY CustomerId

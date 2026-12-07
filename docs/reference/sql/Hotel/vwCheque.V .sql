@@ -1,0 +1,1 @@
+ CREATE view vwCheque as SELECT     BillType, BillNo, ChqNo, Title, AccNo, ChqDate, Bank, Branch, City, Amount From dbo.Cheque WHERE     (Status = 1) and cdate= '11/20/2023'

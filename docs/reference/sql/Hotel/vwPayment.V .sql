@@ -1,0 +1,1 @@
+ CREATE view vwPayment as select cDate ,0 as dr,advance as cr,0 as discount From BillMain where cDate='01/Jan/2006' AND advance > 0 Union All SELECT  cdate, dr as dr,cr AS cr,0 as discount From foc WHERE cdate = '01/Jan/2006' Union All select cDate,0 as dr,0 as cr,discount as Discount From CheckOutMain where cDate='01/Jan/2006'

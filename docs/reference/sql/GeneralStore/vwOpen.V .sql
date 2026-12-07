@@ -1,0 +1,1 @@
+CREATE view vwOpen as  select dr-cr as bal from account where code='0005' Union select sum(isnull(dr,0))-sum(isnull(cr,0)) as bal from recacc where code ='0005'

@@ -1,0 +1,1 @@
+ CREATE view vwPerseExpenses as select * from generalStore.dbo.vwPaidexpenses

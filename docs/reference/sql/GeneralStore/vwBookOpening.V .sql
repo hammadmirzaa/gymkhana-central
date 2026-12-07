@@ -1,0 +1,1 @@
+CREATE VIEW vwBookOpening AS SELECT     Code, SUM(ISNULL(Dr, 0) - ISNULL(Cr, 0)) AS BAL,  '2006-01-01' AS TDATE From dbo.RecAcc WHERE code= '0010' AND  tDATE <= '2006-01-01' GROUP BY CODE Union All SELECT     CODE, SUM(IsNull(DR, 0) - IsNull(CR, 0)) AS BAL,  '2006-01-01' AS tDATE From account WHERE code= '0010' GROUP BY CODE

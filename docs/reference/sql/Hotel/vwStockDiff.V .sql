@@ -1,0 +1,1 @@
+CREATE VIEW vwStockDiff AS SELECT        dbo.vwItem.itemname, dbo.StockDiff.Qty, dbo.StockDiff.Remarks, dbo.StockDiff.CDate, dbo.StockDiff.Dept, dbo.StockDiff.ItemCode, dbo.vwItem.pprice FROM         dbo.StockDiff INNER JOIN       dbo.vwItem ON dbo.StockDiff.ItemCode = dbo.vwItem.itemcode WHERE     (CDate between  '27/Apr/2026' and  '27/Apr/2026')

@@ -1,0 +1,1 @@
+CREATE view vwEBR11 as SELECT     'Sundry' AS Department, sum(dbo.roomclos.sundry) AS Sale, 0 AS Recoveryy, 0 AS advance, 0 AS Credit, 0 AS cash, 0 AS Creditcard, 0 AS Banks FROM         dbo.roomclos  WHERE     dbo.roomclos.cdate>='11/20/2023' and dbo.roomclos.cdate<='11/20/2023'

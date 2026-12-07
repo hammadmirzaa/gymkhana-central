@@ -1,0 +1,1 @@
+ CREATE view vwEventRec2 as SELECT     EventNo, SUM(Amount) AS Advance From dbo.EventRec WHERE     (Cdate < '20/Nov/2023') GROUP BY EventNo

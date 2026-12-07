@@ -1,0 +1,1 @@
+CREATE view vwEBR7 as SELECT     'Mini Bar' AS Department, sum(mini) AS Sale, 0 AS Recoveryy, 0 AS advance, 0 AS Credit, 0 AS cash, 0 AS Creditcard, 0 AS Banks FROM      roomclos    WHERE     dbo.roomclos.cdate>='11/20/2023' and dbo.roomclos.cdate<='11/20/2023'

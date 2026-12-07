@@ -1,0 +1,1 @@
+CREATE  view vwFinalCashBook as select cdate,(sum(FB)+sum(room)+sum(parsal)+sum(staff)+sum(banquet)-sum(discount)+sum(service)+sum(rent) +sum(extra)+sum(landry)+sum(amount))as Sales,sum(Discount1) as Discount1 from vwCashBook group by cdate

@@ -1,0 +1,1 @@
+CREATE view vwFBRecovery as SELECT     CrNo, CDate, ResId, BillId, Amount, CType, Remarks,discount From dbo.FBCR WHERE     (CDate <= '11/20/2023') AND (CDate >= '11/20/2023')

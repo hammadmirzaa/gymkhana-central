@@ -1,0 +1,1 @@
+CREATE view vwexpense as SELECT     dbo.Category.CatName, SUM(dbo.SalDetail.Amount) AS Amount, dbo.SalDetail.TDate FROM         dbo.SalDetail INNER JOIN dbo.Item ON dbo.SalDetail.ItemCode = dbo.Item.itemcode INNER JOIN dbo.Category ON dbo.Item.CatId = dbo.Category.CatId GROUP BY dbo.Category.CatName, dbo.SalDetail.TDate

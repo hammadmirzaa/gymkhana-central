@@ -1,0 +1,1 @@
+ CREATE view vwUpToMonthRoomRevenue as SELECT     SUM(Rent) AS Rent, CDate From dbo.RoomClos GROUP BY CDate, Rent HAVING       month(CDate) = '11' and  year(CDate) = '2023'

@@ -1,0 +1,1 @@
+CREATE view vwEBR9 as SELECT     'Payments' AS Department, 0 AS Sale, 0 AS Recoveryy, 0 AS advance, 0 AS Credit, SUM(Amount)-SUM(Amount)*2 AS cash, 0 AS Creditcard, 0 AS Banks From dbo.Expans WHERE     (cDate >= '11/20/2023') AND (cDate <= '11/20/2023')

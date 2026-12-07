@@ -1,0 +1,1 @@
+CREATE view ToDateSr as SELECT DISTINCT TOP 100 PERCENT SR, CDate From dbo.RoomClos WHERE     (MONTH(CDate) = '11') ORDER BY CDate

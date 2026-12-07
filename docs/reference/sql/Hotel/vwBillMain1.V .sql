@@ -1,0 +1,1 @@
+ CREATE view vwbillmain1 as  SELECT     BillID, CDate, TableNo, Kot, Total, ResId From dbo.BillMain1 WHERE     (CDate BETWEEN '01/Dec/2026' AND '01/Dec/2026')

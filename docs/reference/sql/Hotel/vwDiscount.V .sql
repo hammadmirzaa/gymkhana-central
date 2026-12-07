@@ -1,0 +1,1 @@
+ CREATE view vwDiscount as SELECT     *  From dbo.discreason WHERE     cdate= '11/20/2023'

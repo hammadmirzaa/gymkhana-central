@@ -1,0 +1,1 @@
+CREATE view vwRoomChkout AS SELECT     Name, NoOfPersons, SR, Room FROM         dbo.CheckInOut WHERE      (dbo.CheckInOut.ArrivalDt <>  '20/Nov/2023') and status =1 and (dbo.CheckInOut.codate =  '20/Nov/2023')

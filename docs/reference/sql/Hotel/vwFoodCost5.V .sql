@@ -1,0 +1,1 @@
+ CREATE view vwFoodCost5 as select Name,sum(bev) as Bev,sum(food)+sum(banquet) as Food,sum(beviss) as BevIss,sum(foodiss) as FoodIss  From vwFoodCost4 WHERE     (CDate BETWEEN '22/Sep/2026' AND '22/Sep/2026') group by Name

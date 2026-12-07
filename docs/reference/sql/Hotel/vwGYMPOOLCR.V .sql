@@ -1,0 +1,1 @@
+CREATE view vwGYMPOOLCR as  SELECT     memberid, amount, remarks, cdate From dbo.GYMPOOLCR WHERE     (cdate <= '11/20/2023') AND (cdate >= '11/20/2023')

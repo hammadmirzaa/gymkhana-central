@@ -1,0 +1,1 @@
+ CREATE view vwEventConsMain  as  SELECT     EConsID, CDate, EventNo, Status, ECost, Cost From dbo.EventConsMain WHERE     (EventNo = '10-11-001')

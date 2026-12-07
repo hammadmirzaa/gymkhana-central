@@ -1,0 +1,1 @@
+CREATE VIEW  vwEventCredit AS         SELECT     SUM(Amount) AS AMOUNT, EventNo         From dbo.EventRec         WHERE     (Cdate <= '11/20/2023')         GROUP BY EventNo

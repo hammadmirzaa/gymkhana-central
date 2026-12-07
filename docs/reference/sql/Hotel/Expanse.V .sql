@@ -1,0 +1,1 @@
+ CREATE view Expanse as SELECT     * From dbo.Expans Where (cdate>='11/20/2023' and cdate<='11/20/2023')

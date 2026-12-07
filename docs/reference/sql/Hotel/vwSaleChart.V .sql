@@ -1,0 +1,1 @@
+CREATE view vwSaleChart AS SELECT     SUM(Rent) + SUM(Extra) AS Sale, CDate as day FROM       dbo.RoomClos WHERE      (dbo.RoomClos.cdate >=  '20/Oct/2023')   group by cdate  

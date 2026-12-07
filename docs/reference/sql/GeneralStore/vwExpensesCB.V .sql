@@ -1,0 +1,1 @@
+ CREATE view vwExpensesCB as select vdate,sum((dr-cr)) as Expences From RecAcc where month(vdate)=2 and year(vDate)=2006 and left(code,4)='0010' group by vdate

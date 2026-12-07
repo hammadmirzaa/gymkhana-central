@@ -1,0 +1,1 @@
+CREATE view vwCheckoutTotal AS SELECT     SR, SUM(Rent) + SUM(Meal) + SUM(Phone) + SUM(Landry) + SUM(Mini) + SUM(Sundry) + SUM(Extra) + sum(bedtax) + sum(cafe) + Sum(marala) + sum(pool) + sum(hall) AS Total,  SUM(Advance) AS Advance FROM         dbo.RoomClos WHERE      (dbo.RoomClos.cdate <>  '20/Nov/2023') and status =1  group by sr 

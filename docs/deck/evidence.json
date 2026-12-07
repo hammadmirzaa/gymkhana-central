@@ -1,0 +1,518 @@
+{
+ "openOld": {
+  "status": 200,
+  "body": {
+   "responseCode": 200,
+   "responseMessage": "Success",
+   "data": [
+    {
+     "id": 1,
+     "bankName": "HBL",
+     "glCode": "05-01-0011",
+     "createdBy": 1008,
+     "updatedBy": 1008,
+     "createdAt": "2023-02-07T11:22:57.977",
+     "updatedAt": "2023-03-02T19:47:30.677",
+     "cityId": 10,
+     "accountNo": "-",
+     "bankAddress": "Gujrat"
+    },
+    {
+     "id": 2,
+     "bankName": "Front RECEPTION Cash",
+     "glCode": "05-01-0001",
+     "createdBy": 1008,
+     "updatedBy": 1008,
+     "createdAt": "2023-02-18T12:28:57.31",
+     "updatedAt": "2023-03-02T19:47:59.873",
+     "cityId": 10,
+     "accountNo": "-",
+     "bankAddress": "0"
+    },
+    {
+     "id": 1002,
+     "bankName": "UBL",
+     "glCode": "05-01-0012",
+     "createdBy": 1008,
+     "updatedBy": 0,
+     "createdAt": "2023-03-02T19:47:16.873",
+     "updatedAt": "2023-03-02T19:47:16.873",
+     "cityId": 10,
+     "accountNo": "-",
+     "bankAddress": "BHIMBER ROAD GUJRAT"
+    },
+    {
+     "id": 2002,
+     "bankName": "SUSPENSE A/C",
+     "glCode": "02-01-0010",
+     "createdBy": 1008,
+     "updatedBy": 0,
+     "createdAt": "2023-03-21T15:38:21.227",
+     "updatedAt": "2023-03-21T15:38:21.227",
+     "cityId": 10,
+     "accountNo": "-",
+     "bankAddress": "0"
+    },
+    {
+     "id": 2003,
+     "bankName": "receivable From Members",
+     "glCode": "04-01-0001",
+     "createdBy": 1008,
+     "updatedBy": 0,
+     "createdAt": "2023-03-22T12:15:17.537",
+     "updatedAt": "2023-03-22T12:15:17.537",
+     "cityId": 10,
+     "accountNo": "-",
+     "bankAddress": "BHIMBER ROAD GUJRAT"
+    },
+    {
+     "id": 2004,
+     "bankName": "Receivable From Outstand Amount",
+     "glCode": "04-01-0011",
+     "createdBy": 1008,
+     "updatedBy": 0,
+     "createdAt": "2023-03-22T12:16:13.093",
+     "updatedAt": "2023-03-22T12:16:13.093",
+     "cityId": 10,
+     "accountNo": "-",
+     "bankAddress": "BHIMBER ROAD GUJRAT"
+    },
+    {
+     "id": 3002,
+     "bankName": "MCB",
+     "glCode": "03-01-0001",
+     "createdBy": 1008,
+     "updatedBy": 0,
+     "createdAt": "2024-06-11T00:23:01.147",
+     "updatedAt": "2024-06-11T00:23:01.147",
+     "cityId": 9,
+     "accountNo": "-",
+     "bankAddress": "Satellite Town"
+    }
+   ]
+  },
+  "brief": "{\n \"responseCode\": 200,\n \"responseMessage\": \"Success\",\n \"data\": [\n  {\n   \"id\": 1,\n   \"bankName\": \"HBL\",\n   \"glCode\": \"05-01-0011\",\n   \"createdBy\": 1008,\n   \"updatedBy\": 1008,\n   \"createdAt\": \"2023-02-07T11:22:57.977\",\n   \"updatedAt\": \"2023-03-02T19:47:30.677\",\n   \"cityId\": 10,\n   \"accountNo\": \"-\",\n   \"bankAddress\": \"Gujrat\"\n  },"
+ },
+ "openNew": {
+  "status": 401,
+  "body": {
+   "message": "Login required",
+   "error": "Unauthorized",
+   "statusCode": 401
+  },
+  "brief": "{\n \"message\": \"Login required\",\n \"error\": \"Unauthorized\",\n \"statusCode\": 401\n}"
+ },
+ "openOldUsers": {
+  "status": 404,
+  "body": ""
+ },
+ "openNewUsers": {
+  "status": 404,
+  "body": {
+   "message": "Cannot GET /api/Roles",
+   "error": "Not Found",
+   "statusCode": 404
+  },
+  "brief": "{\n \"message\": \"Cannot GET /api/Roles\",\n \"error\": \"Not Found\",\n \"statusCode\": 404\n}"
+ },
+ "staffNew": {
+  "status": 403,
+  "body": {
+   "message": "You do not have permission (BANK: view).",
+   "error": "Forbidden",
+   "statusCode": 403
+  },
+  "brief": "{\n \"message\": \"You do not have permission (BANK: view).\",\n \"error\": \"Forbidden\",\n \"statusCode\": 403\n}"
+ },
+ "deptOld": {
+  "status": 200,
+  "body": {
+   "responseCode": 500,
+   "responseMessage": "Failed to retrieve record: The key value at position 0 of the call to 'DbSet<Department>.Find' was of type 'int', which does not match the property type of 'string'.",
+   "data": null
+  },
+  "brief": "{\n \"responseCode\": 500,\n \"responseMessage\": \"Failed to retrieve record: The key value at position 0 of the call to 'DbSet<Department>.Find' was of type 'int', which does not match the property type of 'string'.\",\n \"data\": null\n}"
+ },
+ "deptNew": {
+  "status": 200,
+  "body": {
+   "responseCode": 200,
+   "responseMessage": "Record retrieved.",
+   "data": {
+    "id": 1,
+    "dname": "Bar"
+   }
+  },
+  "brief": "{\n \"responseCode\": 200,\n \"responseMessage\": \"Record retrieved.\",\n \"data\": {\n  \"id\": 1,\n  \"dname\": \"Bar\"\n }\n}"
+ },
+ "statsOld": {
+  "status": 200,
+  "body": {
+   "isSuccess": false,
+   "message": "Error: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913."
+  },
+  "brief": "{\n \"isSuccess\": false,\n \"message\": \"Error: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.\"\n}"
+ },
+ "statsNew": {
+  "status": 200,
+  "body": {
+   "isSuccess": true,
+   "message": "Application types with stats retrieved successfully",
+   "result": [
+    {
+     "id": 2,
+     "applicationName": "Games",
+     "isActive": true,
+     "createdAt": "2026-08-27T18:01:47.343",
+     "updatedAt": "2026-08-27T18:01:47.343",
+     "userCount": 0,
+     "roleCount": 1
+    },
+    {
+     "id": 1,
+     "applicationName": "Members",
+     "isActive": true,
+     "createdAt": "2026-08-27T18:01:47.34",
+     "updatedAt": "2026-08-27T18:01:47.34",
+     "userCount": 6,
+     "roleCount": 3
+    },
+    {
+     "id": 3,
+     "applicationName": "Restaurant",
+     "isActive": true,
+     "createdAt": "2026-08-27T18:01:47.347",
+     "updatedAt": "2026-08-27T18:01:47.347",
+     "userCount": 3,
+     "roleCount": 1
+    }
+   ],
+   "totalCount": 3
+  },
+  "brief": "{\n \"isSuccess\": true,\n \"message\": \"Application types with stats retrieved successfully\",\n \"result\": [\n  {\n   \"id\": 2,\n   \"applicationName\": \"Games\",\n   \"isActive\": true,\n   \"createdAt\": \"2026-08-27T18:01:47.343\",\n   \"updatedAt\": \"2026-08-27T18:01:47.343\",\n   \"userCount\": 0,\n   \"roleCount\": 1\n  },\n  {\n   \"id\": 1,\n   \"applicationName\": \"Members\","
+ },
+ "recipeItem": {
+  "c": 1,
+  "r": 1,
+  "m": 4
+ },
+ "recipeOld": {
+  "status": 200,
+  "body": {
+   "responseCode": 500,
+   "responseMessage": "Failed to load recipe: Unable to cast object of type 'System.String' to type 'System.Decimal'.",
+   "data": null
+  },
+  "brief": "{\n \"responseCode\": 500,\n \"responseMessage\": \"Failed to load recipe: Unable to cast object of type 'System.String' to type 'System.Decimal'.\",\n \"data\": null\n}"
+ },
+ "recipeNew": {
+  "status": 200,
+  "body": {
+   "responseCode": 200,
+   "responseMessage": "Recipe loaded.",
+   "data": {
+    "itemCode": 1,
+    "itemName": "Tarragon Chicken Steak",
+    "resId": 1,
+    "menuId": 4,
+    "ingredientCount": 19,
+    "ingredients": [
+     {
+      "id": 69,
+      "code": 1,
+      "sno": 2,
+      "itemCode": 21,
+      "ingredientName": "Mustered Paste ((3kg)",
+      "unitType": "kg        ",
+      "consType": "kg",
+      "usagef": 0.005,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 70,
+      "code": 1,
+      "sno": 3,
+      "itemCode": 49,
+      "ingredientName": "Corn oil",
+      "unitType": "liter     ",
+      "consType": "liter",
+      "usagef": 0.003,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 71,
+      "code": 1,
+      "sno": 4,
+      "itemCode": 85,
+      "ingredientName": "French Fries",
+      "unitType": "kg        ",
+      "consType": "kg",
+      "usagef": 0.035,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 72,
+      "code": 1,
+      "sno": 5,
+      "itemCode": 159,
+      "ingredientName": "Carrot ",
+      "unitType": "Kg        ",
+      "consType": "Kg",
+      "usagef": 0.04,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 73,
+      "code": 1,
+      "sno": 6,
+      "itemCode": 175,
+      "ingredientName": "Zakui",
+      "unitType": "Kg        ",
+      "consType": "Kg",
+      "usagef": 0.03,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 74,
+      "code": 1,
+      "sno": 7,
+      "itemCode": 165,
+      "ingredientName": "Bronkli",
+      "unitType": "Kg        ",
+      "consType": "Kg",
+      "usagef": 0.05,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 75,
+      "code": 1,
+      "sno": 8,
+      "itemCode": 353,
+      "ingredientName": "Fresh Bean ",
+      "unitType": "Kg        ",
+      "consType": "Kg",
+      "usagef": 0.03,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 76,
+      "code": 1,
+      "sno": 9,
+      "itemCode": 67,
+      "ingredientName": "White butter ",
+      "unitType": "kg        ",
+      "consType": "kg",
+      "usagef": 0.04,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 77,
+      "code": 1,
+      "sno": 10,
+      "itemCode": 63,
+      "ingredientName": "Milk Pack",
+      "unitType": "liter     ",
+      "consType": "liter",
+      "usagef": 0.11,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 78,
+      "code": 1,
+      "sno": 11,
+      "itemCode": 64,
+      "ingredientName": " Milk Cream",
+      "unitType": "No        ",
+      "consType": "No",
+      "usagef": 0.3,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 79,
+      "code": 1,
+      "sno": 12,
+      "itemCode": 67,
+      "ingredientName": "White butter ",
+      "unitType": "kg        ",
+      "consType": "kg",
+      "usagef": 0.015,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 80,
+      "code": 1,
+      "sno": 12,
+      "itemCode": 176,
+      "ingredientName": "Chicken boneless seena",
+      "unitType": "Kg        ",
+      "consType": "Kg",
+      "usagef": 0.28,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 81,
+      "code": 1,
+      "sno": 13,
+      "itemCode": 50,
+      "ingredientName": "Darra Mirch",
+      "unitType": "kg        ",
+      "consType": "kg",
+      "usagef": 0.01,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 82,
+      "code": 1,
+      "sno": 14,
+      "itemCode": 277,
+      "ingredientName": "Kachri Powder ",
+      "unitType": "Kg        ",
+      "consType": "Kg",
+      "usagef": 0.05,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 83,
+      "code": 1,
+      "sno": 15,
+      "itemCode": 32,
+      "ingredientName": "Plane Salt ",
+      "unitType": "kg        ",
+      "consType": "kg",
+      "usagef": 0.0063,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 84,
+      "code": 1,
+      "sno": 16,
+      "itemCode": 169,
+      "ingredientName": "Garlic ",
+      "unitType": "Kg        ",
+      "consType": "Kg",
+      "usagef": 0.005,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 85,
+      "code": 1,
+      "sno": 17,
+      "itemCode": 29,
+      "ingredientName": "White Peper",
+      "unitType": "kg        ",
+      "consType": "kg",
+      "usagef": 0.005,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 86,
+      "code": 1,
+      "sno": 18,
+      "itemCode": 30,
+      "ingredientName": "Black Pepper Powder ",
+      "unitType": "kg        ",
+      "consType": "kg",
+      "usagef": 0.005,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     },
+     {
+      "id": 87,
+      "code": 1,
+      "sno": 19,
+      "itemCode": 56,
+      "ingredientName": "Chicken Powder (knorr 1Kg )",
+      "unitType": "kg        ",
+      "consType": "kg",
+      "usagef": 0.007,
+      "usageh": 0,
+      "usages": 0,
+      "usagexl": 0,
+      "menuid": 4,
+      "resId": 1
+     }
+    ]
+   }
+  },
+  "brief": "{\n \"responseCode\": 200,\n \"responseMessage\": \"Recipe loaded.\",\n \"data\": {\n  \"itemCode\": 1,\n  \"itemName\": \"Tarragon Chicken Steak\",\n  \"resId\": 1,\n  \"menuId\": 4,\n  \"ingredientCount\": 19,\n  \"ingredients\": [\n   {\n    \"id\": 69,\n    \"code\": 1,\n    \"sno\": 2,\n    \"itemCode\": 21,\n    \"ingredientName\": \"Mustered Paste ((3kg)\","
+ },
+ "billing": {
+  "n": 48,
+  "opening": 144000,
+  "total": 288000
+ },
+ "bankCount": {
+  "n": null
+ }
+}

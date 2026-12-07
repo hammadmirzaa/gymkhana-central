@@ -1,0 +1,1 @@
+CREATE view vwRoomRecovery as SELECT     CrNo, AcNo, CDate, Amount, Type, Remarks,discount From dbo.RoomCR WHERE     (Billtype = 'Recovery') AND (CDate <= '11/20/2023') AND (CDate >= '11/20/2023')

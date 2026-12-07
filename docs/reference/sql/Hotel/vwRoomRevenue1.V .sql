@@ -1,0 +1,1 @@
+ CREATE view vwRoomRevenue1 as  SELECT     SR, SUM(Rent)  AS Rent  From dbo.RoomClos  WHERE     (CDate = '11/20/2023')  GROUP BY SR

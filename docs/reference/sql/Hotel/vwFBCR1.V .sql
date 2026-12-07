@@ -1,0 +1,1 @@
+CREATE view vwFBCR1 as  SELECT     CDate, BillID, TableNo, Net AS Total, remarks,guest From dbo.BillMain WHERE     (Status = 'open')  and cdate >= '24/Apr/2026' and cdate <= '24/Apr/2026' and left(tableno,5)='Staff' AND (ResID = 1)

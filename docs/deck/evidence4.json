@@ -1,0 +1,51 @@
+{
+ "openOld": {
+  "status": 200,
+  "responseCode": 200,
+  "memberFields": 87,
+  "hasNic": true,
+  "hasPhone": true,
+  "hasEmail": true,
+  "hasAddress": true,
+  "bank": 1,
+  "family": 0,
+  "documents": 0
+ },
+ "openNew": {
+  "status": 401,
+  "body": {
+   "message": "Login required",
+   "error": "Unauthorized",
+   "statusCode": 401
+  }
+ },
+ "listOld": {
+  "status": 200,
+  "count": 1379
+ },
+ "listNew": {
+  "status": 401,
+  "body": {
+   "message": "Login required",
+   "error": "Unauthorized",
+   "statusCode": 401
+  }
+ },
+ "logsOld": {
+  "responseCode": 204,
+  "responseMessage": "No logs found for the specified member.",
+  "data": null
+ },
+ "progressCols": [
+  "Id",
+  "MemberId",
+  "StepNumber",
+  "StepName",
+  "IsCompleted",
+  "CompletedAt",
+  "CreatedAt",
+  "UpdatedAt",
+  "Remarks"
+ ],
+ "members": 1379
+}

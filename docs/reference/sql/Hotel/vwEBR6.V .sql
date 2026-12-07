@@ -1,0 +1,1 @@
+CREATE view vwEBR6 as SELECT     'Laundry' AS Department, sum(Landry) AS Sale, 0 AS Recoveryy, 0 AS advance, 0 AS Credit, 0 AS cash, 0 AS Creditcard,                       0 AS Banks FROM        roomclos WHERE     cdate>='11/20/2023' and cdate<='11/20/2023'

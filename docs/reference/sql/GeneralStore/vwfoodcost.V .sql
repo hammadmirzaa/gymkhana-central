@@ -1,0 +1,1 @@
+ CREATE view vwfoodcost as select tDate, (dr - cr) as FoodExpenses  from vDETAIL where Month(tDate)=2  and Year(tDate)=2006 and code='0001'

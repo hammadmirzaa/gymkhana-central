@@ -1,0 +1,1 @@
+CREATE VIEW VWTODAYFUNCTION AS SELECT     EventNo, Grand From dbo.EventBill WHERE     fdate>='11/20/2023' and fdate<='11/20/2023'

@@ -1,0 +1,1 @@
+CREATE VIEW vwBookVno AS SELECT DISTINCT Code, Keys From dbo.recacc WHERE code='0010' AND tdate >= '2006-01-01' AND tdate <= '2006-12-31'

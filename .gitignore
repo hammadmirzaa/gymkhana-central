@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.next/
+coverage/
+docs/reference/decompiled-old-api/
+database/backups/
+*.log
+
+backend/Upload/
+Upload/
+backend/scratch-*.cjs
+frontend/test-results/
+frontend/playwright-report/

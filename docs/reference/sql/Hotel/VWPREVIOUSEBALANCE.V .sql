@@ -1,0 +1,1 @@
+CREATE VIEW  VWPREVIOUSEBALANCE AS         SELECT     SUM(Amount) AS AMOUNT, EventNo         From dbo.EventRec         WHERE     (Cdate < '16/Sep/2006')         GROUP BY EventNo
